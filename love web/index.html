@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ALWAYS ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="hearts-container" id="hearts"></div>
+
+    <!-- PASSWORD SCREEN -->
+    <section id="password-screen">
+        <div class="password-box">
+            <span class="small-heart">♡</span>
+            <h1>ALWAYS</h1>
+            <p>A little place made just for you.</p>
+
+            <input type="password" id="password" placeholder="Enter our secret word">
+
+            <button onclick="checkPassword()">Open My Heart</button>
+
+            <p id="error-message"></p>
+        </div>
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="main-content" class="hidden">
+
+        <!-- HOME -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">A LITTLE STORY ABOUT US</p>
+
+                <h1>ALWAYS</h1>
+
+                <div class="line"></div>
+
+                <p class="hero-text">
+                    Some people become a beautiful part of your story.
+                    You became my favorite part.
+                </p>
+
+                <a href="#story" class="discover-btn">DISCOVER OUR STORY ↓</a>
+            </div>
+        </section>
+
+
+        <!-- OUR STORY -->
+        <section class="story section" id="story">
+
+            <p class="subtitle reveal">WHERE IT ALL BEGAN</p>
+
+            <h2 class="section-title reveal">Our Little Story</h2>
+
+            <div class="story-card reveal">
+                <h3>29 / 12 / 2025</h3>
+
+                <p>
+                    A simple day that became the beginning
+                    of something so special.
+                </p>
+
+                <p>
+                    I never knew that one conversation
+                    could become so many beautiful memories.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- SONG -->
+        <section class="song-section section">
+
+            <p class="subtitle reveal">A SONG THAT REMINDS ME OF YOU</p>
+
+            <h2 class="section-title reveal">Our Song</h2>
+
+            <div class="music-card reveal">
+
+                <div class="music-icon">♫</div>
+
+                <h3>Our Little Melody</h3>
+
+                <p>Every song sounds different when it reminds me of you.</p>
+
+                <audio controls preload="metadata">
+    <source src="our-songe.mp3" type="audio/mpeg">
+    Your browser does not support this audio.
+</audio>
+
+            </div>
+
+        </section>
+
+
+        <!-- LETTER -->
+        <section class="letter-section section">
+
+            <p class="subtitle reveal">WORDS FROM MY HEART</p>
+
+            <h2 class="section-title reveal">To My Favorite Person</h2>
+
+            <div class="letter-card reveal">
+
+                <p>
+                    مش عارفة أبدأ كلامي إزاي، بس عارفة إن مهما كتبت مش هقدر أوصفلك إنت بقيت إيه بالنسبالي.
+                </p>
+
+                <p>
+                    يوم 29/12/2025 بالنسبالي مش مجرد تاريخ، ده اليوم اللي بدأت فيه حكاية بقت من أغلى الحاجات على قلبي.
+                </p>
+
+                <p>
+                    سنة عدت فيها ضحك وفرحة واشتياق ومواقف كتير، وتفاصيل صغيرة يمكن متكونش مهمة لأي حد، بس بالنسبالي هتفضل ذكريات بحبها.
+                </p>
+
+                <p>
+                    عايزة أشكرك على وجودك في حياتي، وعلى كل لحظة حلوة كنت سبب فيها، وعلى كل مرة خلتني أحس إني مش لوحدي.
+                </p>
+
+                <p>
+                    أنا مش مستنية إن كل أيامنا تكون مثالية، بس نفسي نفضل دايمًا نفهم بعض ونختار بعض، ونعدي أي حاجة وإحنا مع بعض.
+                </p>
+
+                <p>
+                    نفسي نعيش ذكريات أكتر، ونضحك أكتر، ونفضل بعد سنين نفتكر إن كل ده بدأ يوم 29/12.
+                </p>
+
+                <p>
+                    أنا مبسوطة إنك إنت الشخص اللي شاركني السنة دي، ومتحمسة لكل اللي لسه مستنينا.
+                </p>
+
+                <p>
+                    كل سنة وإنت من أجمل الحاجات اللي حصلتلي.
+                </p>
+
+                <h3>I LOVE YOU, ALWAYS. ♡</h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- BEST PHOTO -->
+        <section class="photo-section section">
+
+            <p class="subtitle reveal">A MOMENT I LOVE</p>
+
+            <h2 class="section-title reveal">BEST PHOTO</h2>
+
+            <div class="photo-frame reveal">
+
+                <img src="image/best-photo.jpeg" alt="Our favorite photo">
+
+            </div>
+
+            <p class="photo-caption reveal">
+                My favorite view will always be us.
+            </p>
+
+        </section>
+
+
+        <!-- BEST DAY -->
+        <section class="photo-section section">
+
+            <p class="subtitle reveal">A DAY TO REMEMBER</p>
+
+            <h2 class="section-title reveal">BEST DAY</h2>
+
+            <div class="photo-frame reveal">
+
+                <img src="image/best-day.jpeg" alt="Our best day">
+
+            </div>
+
+            <p class="photo-caption reveal">
+                The Day You Confessed Your Love to Me.
+            </p>
+
+        </section>
+
+
+        <!-- WHY I LOVE YOU -->
+        <section class="reasons-section section">
+
+            <p class="subtitle reveal">A MILLION LITTLE REASONS</p>
+
+            <h2 class="section-title reveal">Why I Love You</h2>
+
+            <p class="reasons-intro reveal">
+                There are so many reasons...
+                Here are just a few. Tap each one. ♡
+            </p>
+
+            <div class="reasons-grid">
+
+                <button class="reason-card reveal" onclick="showReason(0)">
+                    <span>01</span>
+                    <div class="reason-symbol">✧</div>
+                    <h3>Your Smile</h3>
+                    <p>Tap to discover</p>
+                </button>
+
+                <button class="reason-card reveal" onclick="showReason(1)">
+                    <span>02</span>
+                    <div class="reason-symbol">♡</div>
+                    <h3>Your Heart</h3>
+                    <p>Tap to discover</p>
+                </button>
+
+                <button class="reason-card reveal" onclick="showReason(2)">
+                    <span>03</span>
+                    <div class="reason-symbol">✦</div>
+                    <h3>Your Presence</h3>
+                    <p>Tap to discover</p>
+                </button>
+
+                <button class="reason-card reveal" onclick="showReason(3)">
+                    <span>04</span>
+                    <div class="reason-symbol">∞</div>
+                    <h3>The Little Things</h3>
+                    <p>Tap to discover</p>
+                </button>
+
+            </div>
+
+            <div class="reason-message" id="reason-message">
+                <div class="glow-heart">♡</div>
+                <p id="reason-text">Choose a little reason...</p>
+            </div>
+
+        </section>
+
+
+        <!-- FINAL ENVELOPE -->
+        <section class="final-section section">
+
+            <p class="subtitle reveal">ONE LAST LITTLE SURPRISE</p>
+
+            <h2 class="section-title reveal">Open When You're Ready</h2>
+
+            <p class="envelope-hint reveal">
+                There's something waiting for you inside.
+            </p>
+
+            <button class="envelope-button reveal" id="envelope" onclick="openEnvelope()">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-inside">
+
+                        <span class="letter-heart">♡</span>
+
+                        <p>
+                            May all the years ahead find us
+                            together, in love and peace.
+                        </p>
+
+                        <h3>Forever choosing each other.</h3>
+
+                        <span class="letter-signature">ALWAYS ♡</span>
+
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-seal">♡</div>
+
+                </div>
+
+            </button>
+
+            <p class="envelope-bottom reveal" id="envelope-bottom">
+                Made with love, just for you.
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>ONE YEAR DOWN, FOREVER TO GO.</p>
+            <span>ALWAYS ♡</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
